@@ -2,6 +2,7 @@ import Image from "next/image";
 import Header from "./components/Header";
 import Galerie from "./components/Galerie";
 import VillaInfo from "./components/VillaInfo";
+import  { ReservationForm } from "./components/Reservation";
 
 export default function Home() {
   return (
@@ -15,6 +16,8 @@ export default function Home() {
         hasPool={true}
         hasKitchen={true}
       />
+
+      <ReservationForm/>
     </>
   );
 }
